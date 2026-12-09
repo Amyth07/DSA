@@ -3,6 +3,9 @@ class Solution:
         res = 0
         curr_min = prices[0]
         for num in prices:
-            curr_min = min(num, curr_min)
-            res = max(res, num-curr_min)
+            if num < curr_min:
+                curr_min = num
+                curr_min = min(num, curr_min)
+            else:
+                res = max(res, num-curr_min)
         return res
