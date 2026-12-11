@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0242-valid-anagram](https://github.com/Amyth07/DSA/tree/master/0242-valid-anagram) |
 | [0525-contiguous-array](https://github.com/Amyth07/DSA/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Amyth07/DSA/tree/master/0560-subarray-sum-equals-k) |
 ## Prefix Sum
@@ -37,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/Amyth07/DSA/tree/master/0125-valid-palindrome) |
+| [0242-valid-anagram](https://github.com/Amyth07/DSA/tree/master/0242-valid-anagram) |
 ## Tree
 |  |
 | ------- |
@@ -53,4 +55,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0226-invert-binary-tree](https://github.com/Amyth07/DSA/tree/master/0226-invert-binary-tree) |
+## Sorting
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/Amyth07/DSA/tree/master/0242-valid-anagram) |
 <!---LeetCode Topics End-->
