@@ -1,12 +1,12 @@
 class Solution:
     def maxSubArray(self, nums: list[int]) -> int:
-        res = running_sum = nums[0]
-        
-        for i in range(1, len(nums)):
-            if nums[i] > running_sum+nums[i]:
-                running_sum = nums[i]
-            else:
-                running_sum += nums[i]
+        _max = res = nums[0]
 
-            res = max(res, running_sum)
+        for i in range(1, len(nums)):
+            if nums[i] > _max+nums[i]:
+                _max = nums[i]
+            else:
+                _max += nums[i]
+            
+            res = max(res, _max)
         return res
